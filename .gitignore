@@ -1,0 +1,10 @@
+corpus.txt
+.env
+
+# virtual environments
+.venv/
+venv/
+
+# python 
+__pycache__/
+*.pyc
